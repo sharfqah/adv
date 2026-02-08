@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        input[type="text"]{
+            border: 2px solid midnightblue;
+        }
+
+        input[type="password"]{
+            border: 2px solid slategray
+        }
+
+        ul > li {
+            color: aquamarine;
+        }
+
+        h1 + p {
+            color: cadetblue;
+            font-size: 30px;
+        }
+        a:hover{
+            color:darkslategray;
+            font-size: 3opx;
+        }
+         
+        li:nth-child(2){
+            background-color:cornsilk;
+        }
+
+        ul li::before{
+            content: "🎱"
+        }
+        p::first-letter{
+            color:cornflowerblue;
+            font-size: 30px;
+        }
+
+        ul li::after{
+            content: "🎶"
+        }
+
+        a::after{
+            content:"💙"
+        }
+
+        p:not(.cl1){
+            border: 2px dashed cyan;
+        }
+    </style>
+</body>
+<h1>Advanced selector</h1>
+<p class="cl1">Personal details</p>
+<p class="cl2">Registration form</p>
+<label for="name">Username</label>
+<input type="text"><br><br>
+<label for="password">Password</label>
+<input type="password"><br><br>
+
+<ul>
+    <li>Math</li>
+    <li>Physics</li>
+    <li>Chemistry</li>
+    <li>History</li>
+</ul>
+<a href="#Home">Home</a>
+</html>
